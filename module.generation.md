@@ -72,7 +72,9 @@ Generate the Hawkes branching comment tree. By now only with Weibull root intens
     
 * ### continue_hawkes_comment_tree(given_tree, start_time, root_params, offspring_params, T_root, T_comments, limit_tree_size=None, limit_root_size=None, limit_comments_size=None):
 
-Given an initial subtree of a discussion, generate the rest of tree using Hawkes branching process with inferred parameters. Same stopping conditions as in `hawkes_comment_tree()`.
+Given an initial subtree of a discussion, generate the rest of tree using Hawkes branching process with inferred parameters. Same stopping conditions as in `hawkes_comment_tree()`. 
+
+!!  It is important here that node ids are integers. Use function `relabel_nodes_to_int(tree)` to obtain such labelling  !!
 
     Input:
         given_tree: nx.Graph()               -- initial subtree, from which to start generation
