@@ -65,7 +65,7 @@ Truncate the tree at the given size `truncate_size`.
 
 * ### relabel_nodes_to_int(tree)
 
-Return the tree with relabelled nodes as integers.
+Return the tree with relabelled nodes as integers. Time stamps of the node creation will be shifted by the creation time of the root. Creation time of the root node becomes 0.
 
     Input:
         tree: nx.Graph()    -- discussion tree
