@@ -2,7 +2,7 @@
 
 This module provides tools for generation of the specific non-homogeneous Poisson processes and Hawkes discussion tree. Below you find the reference to functions contained in the module.
 
-* ### weibull_poisson_times(a, b, alpha, T=None, limit_size=None, start_time = 0.0)
+* ### generation.weibull_poisson_times(a, b, alpha, T=None, limit_size=None, start_time = 0.0)
 
 Generate arrival times of Poisson process with Weibull intensity.  Thinning algorithm of Lewis and Shedler [1979] was implemented.
 
@@ -22,7 +22,7 @@ Generate arrival times of Poisson process with Weibull intensity.  Thinning algo
 
     Output: list of arrival times
 
-* ### lognormal_poisson_times(mu, sigma, avg_brnch, T=None, limit_size=None, start_time = 0.0)
+* ### generation.lognormal_poisson_times(mu, sigma, avg_brnch, T=None, limit_size=None, start_time = 0.0)
 
 Generate arrival times of Poisson process with LogNormal intensity. Thinning algorithm of Lewis and Shedler [1979] was implemented.
 
@@ -42,7 +42,7 @@ Generate arrival times of Poisson process with LogNormal intensity. Thinning alg
     Output: 
         list of arrival times
     
-* ### hawkes_comment_tree(root_params, offspring_params, T_root, T_comments, limit_tree_size=None, limit_root_size=None, limit_comments_size=None)
+* ### generation.hawkes_comment_tree(root_params, offspring_params, T_root, T_comments, limit_tree_size=None, limit_root_size=None, limit_comments_size=None)
 
 Generate the Hawkes branching comment tree. By now only with Weibull root intensity and LogNormal intensity for offsprings. 
 
@@ -70,7 +70,7 @@ Generate the Hawkes branching comment tree. By now only with Weibull root intens
         g: nx.Graph()                        -- generated tree
         _: bool                              -- whether the generated tree did not exceed the limit_tree_size
     
-* ### continue_hawkes_comment_tree(given_tree, start_time, root_params, offspring_params, T_root, T_comments, limit_tree_size=None, limit_root_size=None, limit_comments_size=None):
+* ### generation.continue_hawkes_comment_tree(given_tree, start_time, root_params, offspring_params, T_root, T_comments, limit_tree_size=None, limit_root_size=None, limit_comments_size=None):
 
 Given an initial subtree of a discussion, generate the rest of tree using Hawkes branching process with inferred parameters. Same stopping conditions as in `hawkes_comment_tree()`. 
 
