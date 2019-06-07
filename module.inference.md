@@ -4,7 +4,7 @@ This module provides tools to fit the Hawkes branching process given the comment
 
 Below you find the reference to functions contained in the module. 
 
-* ### mu(root_comment_arrivals, initial_guess = [50, 500, 1.8])
+* ### inference.mu(root_comment_arrivals, initial_guess = [50, 500, 1.8])
 
 Returns parameters of the $\mu(t)$ function given the comment arrival times to the root.
  
@@ -17,7 +17,7 @@ Returns parameters of the $\mu(t)$ function given the comment arrival times to t
     Output: 
     	parameters: [a,b,alpha]
 
-* ### phi(other_comment_arrivals, initial_guess = [4,2])
+* ### inference.phi(other_comment_arrivals, initial_guess = [4,2])
 
 Returns parameters of the $\phi(t)$ function given the comment arrival times to other comments. 
     
@@ -30,7 +30,7 @@ Returns parameters of the $\phi(t)$ function given the comment arrival times to 
     Output: 
     	parameters: [mu, sigma]
 
-* ### avg_branching(root_comment_arrivals, other_comment_arrivals)
+* ### inference.avg_branching(root_comment_arrivals, other_comment_arrivals)
 
 Returns average branching number estimation from data. 
     
